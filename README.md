@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1000&color=7928CA&center=true&vCenter=true&width=600&lines=AI+%26+ML+Engineer+in+the+Making;Open+Source+Contributor;Building+RAG+Systems+%26+Data+Pipelines;B.Tech+CSE+%E2%80%94+PSIT+Kanpur+(2024%E2%80%932028);IEEE+RAS+Chair+%26+Technical+Community+Builder" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1000&color=7928CA&center=true&vCenter=true&width=600&lines=AI+%26+ML+Engineer+in+the+Making;Student+Research+Intern+%40+IIT+Kanpur;Open+Source+Contributor;Building+RAG+Systems+%26+Data+Pipelines;B.Tech+CSE+%E2%80%94+PSIT+Kanpur+(2024%E2%80%932028);IEEE+RAS+Chair+%26+Technical+Community+Builder" alt="Typing SVG" />
   </a>
 </p>
 
@@ -30,7 +30,7 @@
 
 I am a Computer Science and Engineering student at **PSIT Kanpur, AKTU** (2024–2028), working at the intersection of AI, machine learning, and practical software engineering.
 
-My projects focus on **information retrieval systems, grounded LLM applications, and data analytics pipelines** — problems where correctness, explainability, and engineering rigor matter as much as raw capability. I'm particularly interested in the failure modes of AI systems and designing architectures that handle them predictably.
+My projects focus on **information retrieval systems, grounded LLM applications, multi-model AI orchestration, and data analytics pipelines** — problems where correctness, explainability, and engineering rigor matter as much as raw capability. I'm particularly interested in the failure modes of AI systems and designing architectures that handle them predictably, alongside applied research in conversational AI, speech synthesis, and Virtual Reality (VR) human-computer interaction.
 
 Outside of building, I lead technical communities through **IEEE PSIT** as IEEE RAS Chapter Chair and contribute to organising research tracks and student workshops. I enjoy problems that require thinking carefully about system design before writing the first line of code.
 
@@ -54,6 +54,8 @@ Outside of building, I lead technical communities through **IEEE PSIT** as IEEE 
 
 ![Gemini](https://img.shields.io/badge/Google_Gemini-4285F4?style=flat-square&logo=google&logoColor=white)
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![MCP](https://img.shields.io/badge/Model_Context_Protocol-0F172A?style=flat-square)
 ![pgvector](https://img.shields.io/badge/pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Hybrid RAG](https://img.shields.io/badge/Hybrid_RAG_(BM25+Dense)-7928CA?style=flat-square)
 ![RAGAS](https://img.shields.io/badge/RAGAS_Eval-FF6B6B?style=flat-square)
@@ -78,13 +80,28 @@ Outside of building, I lead technical communities through **IEEE PSIT** as IEEE 
 
 ## Experience & Leadership
 
-| Role | Organization | Notes |
-|------|-------------|-------|
-| **AI/ML Intern** | FlyRank AI | Developing and evaluating ML models |
-| **Chapter Chair** | IEEE Robotics & Automation Society (RAS), PSIT | Leading workshops and research tracks |
-| **Branch Treasurer** | IEEE PSIT Student Branch | Operations, budgeting, and strategy |
-| **Ex-Chapter Chair** | IEEE SIGHT, PSIT | Humanitarian technology initiatives |
-| **Campus Ambassador** | Cognizance (IIT Roorkee) & Techkriti (IIT Kanpur) | Student outreach for national tech fests |
+### Internships
+
+- **Student Research Intern — Indian Institute of Technology Kanpur (Shivani Centre)** *(Nov 2026 – Dec 2026 · Kanpur, Uttar Pradesh, India)*
+  - Developed **Shivani AI**, a question-answering prototype that orchestrates multiple AI models to generate answers.
+  - Built Python AI and Virtual Reality (VR) solutions for research-driven applications, plus data processing and automation pipelines supporting AI experimentation and technology evaluation.
+  - Contributed to an AI-powered digital human avatar of Gaura Pant in collaboration with the Shivani Centre, IIT Kanpur — integrating Generative AI, conversational AI, AI-driven speech synthesis, voice-based human-computer interaction, and 3D avatar animation.
+
+- **AI/ML Intern — FlyRank AI**
+  - Developing and evaluating machine learning models.
+
+### Leadership & Volunteering
+
+| Role | Organization | Duration | Notes |
+|------|-------------|----------|-------|
+| **Chapter Chair** | IEEE Robotics & Automation Society (RAS), PSIT | Jul 2026 – Present | Leading workshops and research tracks |
+| **Branch Treasurer** | IEEE PSIT Student Branch | Jul 2026 – Present | Operations, budgeting, and strategy |
+| **Ex-Chapter Chair** | IEEE SIGHT, PSIT | Aug 2025 – Jul 2026 | Humanitarian technology initiatives |
+| **Member** | IEEE | Jun 2025 – Present | Global technical professional community |
+| **Campus Ambassador** | Cognizance, IIT Roorkee | Feb 2026 – Mar 2026 | Student outreach for national tech fest |
+| **Campus Ambassador** | Techkriti, IIT Kanpur | Oct 2025 – Mar 2026 | Social media & campus outreach for national tech fest |
+| **Volunteer** | Smart India Hackathon 2025 Grand Finale | Dec 2025 | Event coordination and execution at national level |
+| **Volunteer** | ICNGTSE 2025, PSIT Kanpur | Jul 2025 – Aug 2025 | International Conference on Next Generation Technology in Science & Engineering |
 
 ---
 
@@ -99,12 +116,16 @@ Outside of building, I lead technical communities through **IEEE PSIT** as IEEE 
 
 ## Certifications
 
-| Certificate | Issuer |
-|-------------|--------|
-| Data Analytics Job Simulation | Deloitte Australia |
-| Data Science Job Simulation | British Airways |
-| AI Fluency for Students | AI/ML Principles & Applications |
-| E-SUMMIT 2025 | Entrepreneurship & Technological Innovation |
+| Certificate | Issuer | Issued |
+|-------------|--------|--------|
+| Agentic AI Certified Foundations Associate | Oracle | Aug 2026 |
+| McKinsey.org Forward Program | McKinsey & Company | Jun 2026 |
+| AI Fluency for Students | Anthropic | Apr 2026 |
+| E-SUMMIT 2025 | Entrepreneurship Cell, IIT Kanpur | Feb 2026 |
+| Data Science Job Simulation — British Airways | Forage | Dec 2025 |
+| Data Analytics Job Simulation — Deloitte Australia | Forage | Oct 2025 |
+| IBM Z Datathon 2026 | IBM | 2026 |
+| IEEEXtreme 19.0 Programming | IEEE | — |
 
 ---
 
