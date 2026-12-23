@@ -107,6 +107,7 @@ Outside of building, I lead technical communities through **IEEE PSIT** as IEEE 
 
 ## Achievements
 
+- **2nd Position — Smart India Hackathon (SIH) Internal Hackathons:** Secured second position in the SIH internal hackathons.
 - **Top 100 Finalist — Hack Hatch 2025 (E-Cell, IIIT Delhi):** Selected among top 100 teams from 2,500+ nationwide participants.
 - **ProTech Event (PSIT Kanpur):** Technical presentation and project execution; covered in local news.
 - **Global Rank 1146 — IEEE Xtreme 19.0:** 24-hour competitive programming contest; ranked 1,146 out of 8,169 registered teams worldwide.
