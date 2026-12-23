@@ -165,15 +165,6 @@ Outside of building, I lead technical communities through **IEEE PSIT** as IEEE 
 
 ---
 
-## Current Interests
-
-I am actively exploring:
-- **Retrieval-Augmented Generation** — hybrid retrieval architectures, reranking strategies, and hallucination-resistant grounding patterns.
-- **ML for structured/tabular data** — fraud detection, anomaly scoring, and cost-sensitive classification under severe class imbalance.
-- **Responsible AI system design** — epistemic uncertainty modelling, deterministic safety layers, and human-in-the-loop workflows.
-
----
-
 ## Connect
 
 I am open to collaborating on projects in AI/ML systems, information retrieval, data engineering, and applied research. If you are working on something interesting, feel free to reach out.
